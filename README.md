@@ -22,4 +22,4 @@ Group Order Split helps a group of 2 to 6 people share one online order and spli
 - Bassam Mohammad Khamies — QA Tester (Docs & GitHub Lead)
 - Awwab Sindi — QA Engineer
 - Abdulmalik — QA Engineer
-- Abdulaziz — Software Developer
+- Abdulaziz Altuwairqi — Software Developer
